@@ -1,3 +1,13 @@
+## [2.2.0](https://github.com/ibm-hyper-protect/contract-cli/compare/v2.1.0...v2.2.0) (2026-12-03)
+
+### Features
+
+* update Go to 1.27.4 and dependencies ([#220](https://github.com/ibm-hyper-protect/contract-cli/issues/220)) ([83f716f](https://github.com/ibm-hyper-protect/contract-cli/commit/83f716fa03f913f5462efa661f0ae84bbb1274e8))
+
+### Miscellaneous Chores
+
+* **homebrew:** update cask for contract-cli v2.1.0 ([a4ac8fd](https://github.com/ibm-hyper-protect/contract-cli/commit/a4ac8fd55226e6b4fb1c4e7183e190d944d0a882))
+
 ## [2.1.0](https://github.com/ibm-hyper-protect/contract-cli/compare/v2.0.1...v2.1.0) (2026-11-27)
 
 ### Features
