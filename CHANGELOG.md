@@ -1,3 +1,14 @@
+## [2.3.0](https://github.com/ibm-hyper-protect/contract-cli/compare/v2.2.0...v2.3.0) (2026-12-09)
+
+### Features
+
+* add contributors to github releases ([#222](https://github.com/ibm-hyper-protect/contract-cli/issues/222)) ([c728a3a](https://github.com/ibm-hyper-protect/contract-cli/commit/c728a3a4b3add21e7a1a1196654f9196f09b0448))
+
+### Miscellaneous Chores
+
+* **deps:** update alpine docker tag to v3.25 ([#221](https://github.com/ibm-hyper-protect/contract-cli/issues/221)) ([84fef9d](https://github.com/ibm-hyper-protect/contract-cli/commit/84fef9d880914611be6a49bc3c836810ee30f953))
+* **homebrew:** update cask for contract-cli v2.2.0 ([6d7d961](https://github.com/ibm-hyper-protect/contract-cli/commit/6d7d961afe1932a8512fd98cc3b1253997ce999b))
+
 ## [2.2.0](https://github.com/ibm-hyper-protect/contract-cli/compare/v2.1.0...v2.2.0) (2026-12-03)
 
 ### Features
