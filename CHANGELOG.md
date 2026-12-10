@@ -1,3 +1,13 @@
+## [2.3.1](https://github.com/ibm-hyper-protect/contract-cli/compare/v2.3.0...v2.3.1) (2026-12-10)
+
+### Bug Fixes
+
+* **deps:** update module github.com/ibm-hyper-protect/contract-go/v3 to v3.6.1 ([#223](https://github.com/ibm-hyper-protect/contract-cli/issues/223)) ([4e60deb](https://github.com/ibm-hyper-protect/contract-cli/commit/4e60debb878b70b7c9b1b529c8a78b8fd96b2435))
+
+### Miscellaneous Chores
+
+* **homebrew:** update cask for contract-cli v2.3.0 ([3d00e2e](https://github.com/ibm-hyper-protect/contract-cli/commit/3d00e2e5bbabb43e430c3abb1cc4fc5552718ff1))
+
 ## [2.3.0](https://github.com/ibm-hyper-protect/contract-cli/compare/v2.2.0...v2.3.0) (2026-12-09)
 
 ### Features
