@@ -1,3 +1,13 @@
+## [2.6.0](https://github.com/ibm-hyper-protect/contract-cli/compare/v2.5.0...v2.6.0) (2026-12-15)
+
+### Features
+
+* Add CCRT 2.2.4.4 encryption cert ([#227](https://github.com/ibm-hyper-protect/contract-cli/issues/227)) ([25c70a8](https://github.com/ibm-hyper-protect/contract-cli/commit/25c70a84b47f866ed52962101796e1183e95ea2e))
+
+### Miscellaneous Chores
+
+* **homebrew:** update cask for contract-cli v2.5.0 ([a075067](https://github.com/ibm-hyper-protect/contract-cli/commit/a07506766dbcb44439cebf1b99a01ea167ccf56f))
+
 ## [2.5.0](https://github.com/ibm-hyper-protect/contract-cli/compare/v2.4.0...v2.5.0) (2026-12-15)
 
 ### Features
