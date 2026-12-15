@@ -1,3 +1,14 @@
+## [2.4.0](https://github.com/ibm-hyper-protect/contract-cli/compare/v2.3.1...v2.4.0) (2026-12-15)
+
+### Features
+
+* Add Rev31 encryption certificate ([#225](https://github.com/ibm-hyper-protect/contract-cli/issues/225)) ([b3daed1](https://github.com/ibm-hyper-protect/contract-cli/commit/b3daed17f90265bb41454ca06b88da4cfedbfb1a))
+
+### Miscellaneous Chores
+
+* **deps:** update docker.io/library/hello-world docker digest to 8c1bdbe ([#224](https://github.com/ibm-hyper-protect/contract-cli/issues/224)) ([e90dc40](https://github.com/ibm-hyper-protect/contract-cli/commit/e90dc40f55a8c8699462087038bb1a4ff4bc67d3))
+* **homebrew:** update cask for contract-cli v2.3.1 ([ea97252](https://github.com/ibm-hyper-protect/contract-cli/commit/ea97252e19e35cc645467a3b2e9a693ae1f9fe09))
+
 ## [2.3.1](https://github.com/ibm-hyper-protect/contract-cli/compare/v2.3.0...v2.3.1) (2026-12-10)
 
 ### Bug Fixes
