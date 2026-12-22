@@ -1,3 +1,13 @@
+## [2.7.0](https://github.com/ibm-hyper-protect/contract-cli/compare/v2.6.0...v2.7.0) (2026-12-22)
+
+### Features
+
+* Updated 1.2.3 Encryption cert CCCO ([#230](https://github.com/ibm-hyper-protect/contract-cli/issues/230)) ([16b1423](https://github.com/ibm-hyper-protect/contract-cli/commit/16b1423e85c4a17a0efa1e7f0a2062fab62b4257))
+
+### Miscellaneous Chores
+
+* **homebrew:** update cask for contract-cli v2.6.0 ([f02e539](https://github.com/ibm-hyper-protect/contract-cli/commit/f02e53930ecea2c5bd0fc5f77d310fc255481cbb))
+
 ## [2.6.0](https://github.com/ibm-hyper-protect/contract-cli/compare/v2.5.0...v2.6.0) (2026-12-15)
 
 ### Features
