@@ -1041,7 +1041,7 @@ contract-cli list-encryptioncert-versions
 
 Output:
 ```json
-{"ccco":[{"mod":"1.2.2","fixpacks":["1.2.2.1","1.2.2.2","1.2.2.3"]},{"mod":"1.2.1","fixpacks":[]},{"mod":"1.2.0","fixpacks":[]}],"ccrt":["26.5.0","26.2.0"],"ccrv":["26.4.1","25.11.0"],"hpvs":["26.5.0","26.2.0"]}
+{"ccco":[{"mod":"1.2.3","fixpacks":[]},{"mod":"1.2.2","fixpacks":["1.2.2.1","1.2.2.2","1.2.2.3"]},{"mod":"1.2.1","fixpacks":[]}],"ccrt":["26.5.0","26.2.0"],"ccrv":["26.4.1","25.11.0"],"hpvs":["26.5.0","26.2.0"]}
 ```
 
 > **Note:** CCRT, CCRV and HPVS list the latest three certificate versions as flat lists.
@@ -1056,20 +1056,20 @@ contract-cli list-encryptioncert-versions --os ccco
 
 Output (latest mod release first; `--ver` accepts any `mod` or `fixpacks` value shown):
 ```json
-{"ccco":[{"mod":"1.2.2","fixpacks":["1.2.2.1","1.2.2.2","1.2.2.3"]},{"mod":"1.2.1","fixpacks":[]},{"mod":"1.2.0","fixpacks":[]}]}
+{"ccco":[{"mod":"1.2.3","fixpacks":[]},{"mod":"1.2.2","fixpacks":["1.2.2.1","1.2.2.2","1.2.2.3"]},{"mod":"1.2.1","fixpacks":[]}]}
 ```
 
 YAML (`--format yaml`):
 ```yaml
 ccco:
+    - mod: 1.2.3
+      fixpacks: []
     - mod: 1.2.2
       fixpacks:
         - 1.2.2.1
         - 1.2.2.2
         - 1.2.2.3
     - mod: 1.2.1
-      fixpacks: []
-    - mod: 1.2.0
       fixpacks: []
 ```
 
@@ -1086,14 +1086,14 @@ contract-cli list-encryptioncert-versions --format yaml
 Output:
 ```yaml
 ccco:
+  - mod: 1.2.3
+    fixpacks: []
   - mod: 1.2.2
     fixpacks:
       - 1.2.2.1
       - 1.2.2.2
       - 1.2.2.3
   - mod: 1.2.1
-    fixpacks: []
-  - mod: 1.2.0
     fixpacks: []
 ccrt:
   - 26.5.0
